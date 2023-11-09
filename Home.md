@@ -1,4 +1,4 @@
-![](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)# Heading 1
+# Heading 1
 
 Here is my text.
 |col1|col2|col3|
@@ -15,7 +15,7 @@ Example:
 [Chorley](https://github.com/oslintw/Second/blob/main/Old-photo-of-Chorley-Lancashire-England-1897.webp)
 
 
-
+![](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
 
 
