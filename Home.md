@@ -12,14 +12,11 @@ Example:
 |Task|Use to provide instructional information, answering the question "How do you do this?"|
 |Reference|Use to provide additional information, such as a table with reference values or additional information.|
 
-![Chorley](https://github.com/oslintw/Second/blob/main/Old-photo-of-Chorley-Lancashire-England-1897.webp)
+![An image of Chorley](https://github.com/oslintw/Second/blob/main/Old-photo-of-Chorley-Lancashire-England-1897.webp)
 
+![An image of an FOI](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
-![FOI](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
-
-
-
-![Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
+![An image of Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
 
 
