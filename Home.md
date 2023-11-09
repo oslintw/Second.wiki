@@ -18,7 +18,7 @@ Example:
 
 ![An image of Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
-![This is the Alt Text](![This is the image](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png))
+![This is the Alt Text]((https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png))
 
 
 
