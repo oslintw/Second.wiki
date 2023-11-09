@@ -14,6 +14,11 @@ Example:
 
 [Chorley](https://github.com/oslintw/Second/blob/main/Old-photo-of-Chorley-Lancashire-England-1897.webp)
 
+
+
+
+
+
 ![An image][Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
 
