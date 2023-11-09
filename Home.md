@@ -19,7 +19,7 @@ Example:
 
 
 
-![An image][Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
+![Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
 
 
