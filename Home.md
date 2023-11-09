@@ -18,6 +18,8 @@ Example:
 
 ![An image of Mt Pleasant](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
+![This is the Alt TExt](![](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png))
+
 
 
 ## Heading 2
