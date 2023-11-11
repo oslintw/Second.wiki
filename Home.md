@@ -1,13 +1,8 @@
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My Topic Subtitle](#My-Topic-Subtitle)
-
+1. [My Topic Title](#Heading-1)
+2. [My Topic Subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 
 # Heading 1
-
-
-
-
 Here is my text.
 |col1|col2|col3|
 ---|---|---
@@ -28,16 +23,23 @@ Example:
 
 ![This is the Alt Text](https://github.com/oslintw/Second/blob/main/Freedom%20of%20Information.png)
 
-
-
 ## Heading 2
 
-### Heading 3
+### This is a long title for a place to link to
 
 #### Heading 4
 
 ##### Heading 5 
 
 Welcome to the Second wiki!
+
+<div align="left">
+<a href=https://www.youtube.com/watch?v=Z-vZuBXoCmk">
+<img src="https://img.youtube.com/vi/Z-vZuBXoCmk/o.jpg" style="width:100%;">
+</a>
+
+</div>
+
+
 
 [oslintw@gmail.com](mailto:oslintw@gmail.com)
